@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="GroceryApp/GroceryApp.csproj" />
+  <Project Path="TaskApp.DAL/TaskApp.DAL.csproj" Id="f2839ab3-3beb-4b59-ac2a-0c467689e36a" />
+  <Project Path="TaskApp.Service/TaskApp.Service.csproj" Id="74279504-a85d-4c14-9221-515f25db8d04" />
+  <Project Path="TaskModel/TaskApp.Model.csproj" Id="7a8c2d15-b4cf-4b49-8d86-0696f3da7240" />
+</Solution>
